@@ -35,3 +35,12 @@ test-results/
 playwright-report/
 .pnpm-store/
 .sixth/
+
+# Local-only: tools, AI, notes, archive (never push)
+.claude/
+_archive/
+CARD.md
+CLAUDE.md
+AGENTS.md
+docs/superpowers/
+*.log

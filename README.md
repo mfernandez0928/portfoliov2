@@ -55,12 +55,7 @@ Any value that starts with `TODO` is unfinished content. `npm run build` stops a
 
 ## Deploy
 
-Static files, hosted on Hostinger. See [docs/DEPLOY.md](docs/DEPLOY.md).
-
-## Project docs
-
-- Design spec: [docs/superpowers/specs/2026-11-29-portfolio-v2-design.md](docs/superpowers/specs/2026-11-29-portfolio-v2-design.md)
-- Build plan: [docs/superpowers/plans/2026-11-29-portfolio-v2.md](docs/superpowers/plans/2026-11-29-portfolio-v2.md)
+Static files. Live on Vercel (`vercel.json`); Hostinger steps in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## How it was built
 
@@ -74,4 +69,4 @@ AI-assisted (Claude Code). I designed it and reviewed every change, and it is co
 
 ## License
 
-© 2026 Mark Ronaldo Fernandez · MarkDev. All rights reserved. The chibi artwork and screenshots are not for reuse.
+All rights reserved. See [LICENSE](LICENSE).
