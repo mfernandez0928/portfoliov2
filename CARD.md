@@ -9,7 +9,7 @@ updated: 2026-11-29
 **Ano ito:** Professional portfolio ko bilang programmer (MarkDev).
 
 ## Status
-- **v2 built** — local branch `portfolio-v2` (push: `git push`), dating `v2` branch (Vite + React 19). Spec: `docs/superpowers/specs/2026-11-29-portfolio-v2-design.md` · Plan: `docs/superpowers/plans/2026-11-29-portfolio-v2.md`
+- **v2 built** — local branch `portfolio-v2` (push: `git push`, naka-set ang push.default=upstream), dating `v2` branch (Vite + React 19). Spec: `docs/superpowers/specs/2026-11-29-portfolio-v2-design.md` · Plan: `docs/superpowers/plans/2026-11-29-portfolio-v2.md`
 - v1 (Next.js) naka-tag na `v1`, code nasa `_archive/v1/`
 - `.env` hindi na tracked (dati naka-commit sa public repo)
 
