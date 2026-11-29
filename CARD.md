@@ -9,7 +9,7 @@ updated: 2026-11-29
 **Ano ito:** Professional portfolio ko bilang programmer (MarkDev).
 
 ## Status
-- **v2 rebuild in progress** sa branch `v2` (Vite + React 19). Spec: `docs/superpowers/specs/2026-11-29-portfolio-v2-design.md` · Plan: `docs/superpowers/plans/2026-11-29-portfolio-v2.md`
+- **v2 built** — local branch `portfolio-v2` (push: `git push`), dating `v2` branch (Vite + React 19). Spec: `docs/superpowers/specs/2026-11-29-portfolio-v2-design.md` · Plan: `docs/superpowers/plans/2026-11-29-portfolio-v2.md`
 - v1 (Next.js) naka-tag na `v1`, code nasa `_archive/v1/`
 - `.env` hindi na tracked (dati naka-commit sa public repo)
 
@@ -32,5 +32,6 @@ Vite + React 19 + TypeScript + Tailwind v4 + GSAP/Lenis · npm · static → Hos
 | Ano | Saan |
 |---|---|
 | Vault notes | `vault/Vision/Sessions/markdev-portfolio/` (wala pa) |
-| Repo | github.com/mfernandez0928/markdev-portfolio |
+| Repo (v2, current) | github.com/mfernandez0928/portfoliov2 — local branch `portfolio-v2` → remote `v2` main |
+| Repo (v1, old) | github.com/mfernandez0928/markdev-portfolio (tag `v1`; may lumang `.env` sa history) |
 | Lumang kopya | `_archive/old-copies/markdev-portfolio-main/` |
