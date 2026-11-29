@@ -44,6 +44,6 @@ export const systems: System[] = [
 ]
 
 export const apps: App[] = [
-  { name: 'Oma Suomi', note: 'Offline app for learning Finnish', url: '' },
+  { name: 'Oma Suomi', note: 'Offline app for learning Finnish', url: 'https://omasuomikieli.vercel.app/' },
   { name: 'Command Center', note: 'Local-first task manager', url: '' },
 ]

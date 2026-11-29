@@ -25,7 +25,7 @@ export const hero = {
 }
 
 export const contact = {
-  bookingUrl: 'TODO: booking link (Cal.com or Calendly)',
+  bookingUrl: 'https://cal.com/mark-ronaldo-fernandez-ii-kbuv87',
   bookLabel: 'Book a free call',
   ctaTitle: 'Have a process that needs a system?',
   ctaText: 'Tell me how your business works today. The first call is free.',

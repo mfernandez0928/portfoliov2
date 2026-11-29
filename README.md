@@ -51,7 +51,7 @@ All text and links live in `src/content/`. Components only read from there.
 | Chibi images | `public/chibi/` |
 | Screenshots | `public/images/projects/` |
 
-Any value that starts with `TODO` is unfinished content. `npm run build` stops and lists every one. Still needed: booking link, demo URLs and the CleanPro screenshot.
+Any value that starts with `TODO` is unfinished content. `npm run build` stops and lists every one. Still needed: demo URLs and the CleanPro screenshot.
 
 ## Deploy
 

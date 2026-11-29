@@ -39,7 +39,6 @@ describe('content', () => {
   test('known TODOs are exactly the missing assets from Mark', () => {
     expect(findTodos(content).sort()).toEqual(
       [
-        'contact.bookingUrl',
         'systems.0.demoUrl',
         'systems.0.screenshot',
         'systems.1.demoUrl',
@@ -54,4 +53,9 @@ test('about copy does not repeat itself', () => {
   expect(content.profile.bio).not.toMatch(/Founder of FerruleOps/)
   expect(content.profile.background).not.toMatch(/aspiring/i)
   expect(content.profile.background).not.toMatch(/^I build/)
+})
+
+test('booking and app links are live https URLs', () => {
+  expect(content.contact.bookingUrl).toBe('https://cal.com/mark-ronaldo-fernandez-ii-kbuv87')
+  expect(content.apps.find((a) => a.name === 'Oma Suomi')?.url).toBe('https://omasuomikieli.vercel.app/')
 })
