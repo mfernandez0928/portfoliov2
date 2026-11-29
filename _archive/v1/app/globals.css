@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --background: 225 28% 7%;
+    --foreground: 210 40% 96%;
+    --muted: 225 18% 18%;
+    --muted-foreground: 215 16% 70%;
+    --card: 226 24% 10%;
+    --card-foreground: 210 40% 96%;
+    --border: 220 18% 20%;
+    --input: 220 18% 20%;
+    --ring: 198 87% 62%;
+    --primary: 198 87% 62%;
+    --primary-foreground: 222 47% 8%;
+    --secondary: 222 22% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --accent: 160 62% 58%;
+    --accent-foreground: 222 47% 8%;
+    --destructive: 0 72% 58%;
+    --destructive-foreground: 210 40% 98%;
+    --popover: 226 24% 10%;
+    --popover-foreground: 210 40% 96%;
+    --radius: 1.25rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at top left, rgba(79, 172, 254, 0.18), transparent 28%),
+      radial-gradient(circle at top right, rgba(94, 234, 212, 0.1), transparent 22%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 24%),
+      linear-gradient(135deg, #090d16 0%, #0d1320 48%, #080c15 100%);
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: linear-gradient(180deg, rgba(255, 255, 255, 0.55), transparent 75%);
+    z-index: -1;
+  }
+
+  ::selection {
+    background: rgba(125, 211, 252, 0.3);
+    color: white;
+  }
+
+  a,
+  button {
+    @apply outline-none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .surface-card {
+    @apply rounded-[28px] border border-white/10 bg-white/5 shadow-[0_10px_60px_rgba(4,10,24,0.45)] backdrop-blur;
+  }
+
+  .section-spacing {
+    @apply py-20 sm:py-24;
+  }
+
+  .section-anchor {
+    scroll-margin-top: 100px;
+  }
+}
