@@ -1,0 +1,44 @@
+/* MarkDev + FerruleOps brand tokens (chosen 2026-12-11: green + IBM Plex Sans).
+   Keep this file identical in markdev-portfolio and ferruleops-website.
+   Mockup: D:\Vision\_meta\brand\brand-sheet.html. Hex copies for canvas/meta live in brand.ts. */
+:root {
+  /* Surfaces */
+  --bg: #0b0e10;
+  --panel: #111518;
+  --card: #151a1d;
+  --card-2: #1a2024;
+  --line: #242c31;
+  --line-2: #2f383e;
+
+  /* Text */
+  --fg: #eef2f4;
+  --muted: #9aa6ae;
+  --dim: #7f8a92; /* 5.5:1 on --bg; the old #6b767e failed 4.5:1 */
+
+  /* Accent */
+  --accent: #3ddc84;
+  --ink: #06170d; /* text on --accent */
+  --soft: rgba(61, 220, 132, 0.12); /* accent tint fill */
+  --accent-line: rgba(61, 220, 132, 0.35); /* accent tint border */
+  --accent-bg: #13201a; /* solid dark green panel */
+
+  /* Fonts */
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radius */
+  --r-sm: 8px; /* chips, inputs, small controls */
+  --r-md: 12px; /* buttons, list items */
+  --r-lg: 16px; /* cards, panels */
+  --r-pill: 999px; /* tags */
+
+  /* Type scale: nothing under 11px */
+  --fs-label: 11px; /* mono labels */
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 24px;
+  --fs-2xl: 32px;
+  --fs-display: clamp(40px, 4.4vw, 60px);
+}

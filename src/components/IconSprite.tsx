@@ -20,7 +20,7 @@ export function IconSprite() {
       <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
       <symbol id="chevL" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
       <symbol id="chevD" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-      <symbol id="badge" viewBox="0 0 24 24"><path d="M12 1.8 14.6 4l3.4-.4.9 3.3 3 1.7-1.1 3.3 1.1 3.3-3 1.7-.9 3.3-3.4-.4L12 22.2 9.4 20l-3.4.4-.9-3.3-3-1.7L3.2 12 2.1 8.7l3-1.7.9-3.3 3.4.4z" fill="#3ddc84"/><path d="m8 12.2 2.7 2.7L16.2 9.4" fill="none" stroke="#06170d" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></symbol>
+      <symbol id="badge" viewBox="0 0 24 24"><path d="M12 1.8 14.6 4l3.4-.4.9 3.3 3 1.7-1.1 3.3 1.1 3.3-3 1.7-.9 3.3-3.4-.4L12 22.2 9.4 20l-3.4.4-.9-3.3-3-1.7L3.2 12 2.1 8.7l3-1.7.9-3.3 3.4.4z" style={{ fill: "var(--accent)" }}/><path d="m8 12.2 2.7 2.7L16.2 9.4" fill="none" style={{ stroke: "var(--ink)" }} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></symbol>
     </svg>
   )
 }

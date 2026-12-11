@@ -12,7 +12,7 @@ export function SystemCard({ s }: { s: System }) {
         style={
           hasShot
             ? { backgroundImage: `url('${s.screenshot}')` }
-            : { backgroundColor: "#151a1d" }
+            : { backgroundColor: "var(--card)" }
         }
         role={hasShot ? "img" : undefined}
         aria-label={hasShot ? `${s.name} screenshot` : undefined}

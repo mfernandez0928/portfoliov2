@@ -1,6 +1,7 @@
 // <head> tags, injected into index.html by the seo-head plugin (vite.config.ts). No DOM: runs in Node and Vitest.
 import { content } from '../content/index.ts'
 import { FERRULEOPS_URL } from '../content/site.ts'
+import { brand } from '../styles/brand.ts'
 
 export const SITE_URL = 'https://portfolio.ferruleops.com'
 const TITLE = 'Mark Fernandez — Systems Developer'
@@ -48,7 +49,7 @@ export function renderHead(baseUrl: string = SITE_URL): string {
     `<title>${escapeAttr(TITLE)}</title>`,
     meta('name', 'description', desc),
     `<link rel="canonical" href="${url}" />`,
-    meta('name', 'theme-color', '#0b0e10'),
+    meta('name', 'theme-color', brand.bg),
     meta('name', 'color-scheme', 'dark'),
     '<link rel="icon" href="/favicon.ico" />',
     meta('property', 'og:type', 'website'),
