@@ -5,7 +5,7 @@ import { About } from "./About.tsx";
 test("about card introduces Mark with facts and the waving chibi", () => {
   render(<About />);
   expect(
-    screen.getByRole("heading", { name: "Mark Ronaldo Fernandez" }),
+    screen.getByRole("heading", { name: "Mark Ronaldo Fernandez II" }),
   ).toBeInTheDocument();
   expect(screen.getByText("PH · FI")).toBeInTheDocument();
   expect(screen.getByText("English · Filipino")).toBeInTheDocument();
@@ -17,7 +17,7 @@ test("about card introduces Mark with facts and the waving chibi", () => {
 test("founder chip links to FerruleOps in a new tab", () => {
   render(<About />);
   const link = screen.getByRole("link", { name: /Founder, FerruleOps/ });
-  expect(link).toHaveAttribute("href", "https://ferruleops.vercel.app/");
+  expect(link).toHaveAttribute("href", "https://frlops.com/");
   expect(link).toHaveAttribute("target", "_blank");
   expect(link).toHaveAttribute("rel", "noopener");
 });
@@ -42,11 +42,17 @@ test("focus card lists the five stack rows and the AI note", () => {
 test("about card includes Mark's background paragraph", () => {
   render(<About />);
   expect(
-    screen.getByText(/I work across the full stack \(front end, back end and databases\)/),
+    screen.getByText(
+      /I work across the full stack \(front end, back end and databases\)/,
+    ),
   ).toBeInTheDocument();
 });
 
-test('bio says where Mark is from and where he lives now', () => {
+test("bio says where Mark is from and where he lives now", () => {
   render(<About />);
-  expect(screen.getByText(/^Developer from the Philippines, currently based in Finland\./)).toBeInTheDocument();
+  expect(
+    screen.getByText(
+      /^Developer from the Philippines, currently based in Finland\./,
+    ),
+  ).toBeInTheDocument();
 });

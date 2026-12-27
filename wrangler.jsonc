@@ -1,0 +1,11 @@
+{
+  // Live site on Cloudflare. Build and deploy settings: docs/DEPLOY.md
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "markdev-portfolio",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./dist",
+    // One page: a wrong path shows the site, not an empty 404
+    "not_found_handling": "single-page-application"
+  }
+}

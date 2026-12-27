@@ -1,10 +1,10 @@
-export const FERRULEOPS_URL = 'https://ferruleops.vercel.app/'
+export const FERRULEOPS_URL = 'https://frlops.com/'
 /** Visible text for FerruleOps links; keep in sync with the URL. */
-export const FERRULEOPS_LABEL = 'ferruleops.vercel.app'
+export const FERRULEOPS_LABEL = 'frlops.com'
 
 export const profile = {
   name: 'Mark Fernandez',
-  fullName: 'Mark Ronaldo Fernandez',
+  fullName: 'Mark Ronaldo Fernandez II',
   role: 'SYSTEMS DEVELOPER',
   avatar: '/chibi/face.webp',
   bio: 'Developer from the Philippines, currently based in Finland. I build the systems small businesses run on, and I hand them over so you own them.',
@@ -31,5 +31,5 @@ export const contact = {
   ctaText: 'Tell me how your business works today. The first call is free.',
   servicesLine: 'Company projects and quotes:',
   footerLine: 'Business inquiries:',
-  copyright: '© 2026 Mark Ronaldo Fernandez · MarkDev',
+  copyright: '© 2026 Mark Ronaldo Fernandez II · MarkDev',
 }

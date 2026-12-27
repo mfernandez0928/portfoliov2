@@ -58,9 +58,9 @@ test("end CTA asks for the call", () => {
 
 test("footer links to FerruleOps", () => {
   render(<Footer />);
-  expect(screen.getByRole("link", { name: "ferruleops.vercel.app" })).toHaveAttribute(
+  expect(screen.getByRole("link", { name: "frlops.com" })).toHaveAttribute(
     "href",
-    "https://ferruleops.vercel.app/",
+    "https://frlops.com/",
   );
 });
 
@@ -68,6 +68,6 @@ test("the full page has no dead links and exactly three FerruleOps links", () =>
   const { container } = render(<App />);
   expect(container.querySelectorAll('a[href="#"], a[href=""]')).toHaveLength(0);
   expect(
-    container.querySelectorAll('a[href="https://ferruleops.vercel.app/"]'),
+    container.querySelectorAll('a[href="https://frlops.com/"]'),
   ).toHaveLength(3);
 });

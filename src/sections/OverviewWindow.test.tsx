@@ -75,7 +75,7 @@ test("how I work step 03 states the AI policy", async () => {
 test("services tab links to FerruleOps", async () => {
   render(<Harness />);
   await userEvent.click(screen.getByRole("tab", { name: "Services" }));
-  const link = screen.getByRole("link", { name: /ferruleops\.vercel\.app/ });
-  expect(link).toHaveAttribute("href", "https://ferruleops.vercel.app/");
+  const link = screen.getByRole("link", { name: /frlops\.com/ });
+  expect(link).toHaveAttribute("href", "https://frlops.com/");
   expect(link).toHaveAttribute("rel", "noopener");
 });

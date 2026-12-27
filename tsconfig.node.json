@@ -15,5 +15,5 @@
     "noUnusedParameters": true,
     "types": ["node"]
   },
-  "include": ["vite.config.ts", "vitest.setup.ts", "scripts", "src/content", "src/components/icons.ts", "src/seo/head.ts"]
+  "include": ["vite.config.ts", "vitest.setup.ts", "scripts", "src/content", "src/components/icons.ts", "src/seo/head.ts", "src/seo/headers.ts"]
 }

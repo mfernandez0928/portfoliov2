@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio.ferruleops.com/sitemap.xml
+Sitemap: https://markdev.frlops.com/sitemap.xml

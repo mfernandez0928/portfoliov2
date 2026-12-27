@@ -3,7 +3,7 @@ import { content } from '../content/index.ts'
 import { FERRULEOPS_URL } from '../content/site.ts'
 import { brand } from '../styles/brand.ts'
 
-export const SITE_URL = 'https://portfolio.ferruleops.com'
+export const SITE_URL = 'https://markdev.frlops.com'
 const TITLE = 'Mark Fernandez — Systems Developer'
 const OG_ALT = 'Mark Fernandez, systems developer: business systems, dashboards and websites.'
 

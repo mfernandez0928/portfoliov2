@@ -1,6 +1,6 @@
 # MarkDev Portfolio v2
 
-Portfolio of **Mark Ronaldo Fernandez**, a systems developer from the Philippines, currently based in Finland. I build web systems, dashboards and websites for small businesses: POS and inventory, business systems, dashboards and fast custom websites. Company work runs under [FerruleOps](https://ferruleops.vercel.app/).
+Portfolio of **Mark Ronaldo Fernandez II**, a systems developer from the Philippines, currently based in Finland. I build web systems, dashboards and websites for small businesses: POS and inventory, business systems, dashboards and fast custom websites. Company work runs under [FerruleOps](https://frlops.com/).
 
 The site introduces me first, shows sample systems you can open and try, and ends with one action: book a free call.
 
@@ -55,7 +55,7 @@ Any value that starts with `TODO` is unfinished content. `npm run build` stops a
 
 ## Deploy
 
-Static files. Live on Vercel (`vercel.json`); Hostinger steps in [docs/DEPLOY.md](docs/DEPLOY.md).
+Static files. Live on Cloudflare at https://markdev.frlops.com (`wrangler.jsonc`), samples on Vercel (`vercel.json`). Steps: [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## How it was built
 

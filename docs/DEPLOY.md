@@ -1,10 +1,26 @@
-# Deploy — portfolio v2 (Hostinger, static)
+# Deploy
 
-1. Fill every TODO in `src/content/` (booking link, demo URLs, CleanPro screenshot). `npm run build` refuses to build while any remain and lists them.
-2. `npm run build` → output in `dist/` (prerendered HTML, assets, `og.png`, `sitemap.xml`, `robots.txt`).
-3. Hostinger hPanel → create subdomain `portfolio.ferruleops.com` → File Manager → upload the **contents** of `dist/` into that subdomain's `public_html`.
-4. Check: open https://portfolio.ferruleops.com, view source shows the page text (prerender worked), share the URL in a chat to see the OG card.
+| | Sample | Live |
+|---|---|---|
+| Host | Vercel | Cloudflare Workers (static assets) |
+| Builds from | any branch | `main` only |
+| Address | `*.vercel.app` | `https://markdev.frlops.com` |
+| Settings | `vercel.json` | `wrangler.jsonc`, `public/_headers` |
+| Search engines | `noindex` | allowed (`noindex` on `*.workers.dev`) |
 
-Different domain? Build with `SITE_URL=https://example.com npm run build` and update `public/robots.txt` + `public/sitemap.xml`.
+## Every change
+1. Work on a branch. Run `npm run lint`, `npm run typecheck`, `npm test`, `npm run e2e`.
+2. Push the branch. Vercel builds a sample link. Check it.
+3. Merge into `main`. Cloudflare builds and publishes `markdev.frlops.com`.
 
-Preview a build with TODOs still in place: `npm run build:draft && npm run preview`.
+## Connect Cloudflare (once)
+1. Cloudflare dashboard > Workers & Pages > Create > import a repository. Give the GitHub app access to `portfoliov2`.
+2. Name `markdev-portfolio`, production branch `main`, build command `npm run build:draft`, deploy command `npx wrangler deploy`.
+3. Settings > Build > Branch control: turn off builds for other branches.
+4. Check the `*.workers.dev` address.
+5. Settings > Domains & Routes > Add > Custom domain: `markdev.frlops.com`. Cloudflare makes the DNS record and the certificate.
+
+`build:draft` allows unfinished content ("Demo coming soon"). When every `TODO` in `src/content/` is filled, change the build command here and in `vercel.json` to `npm run build`, which stops on any `TODO`.
+
+## Undo a bad release
+Cloudflare > Workers & Pages > `markdev-portfolio` > Deployments > pick the last good one > Rollback. Then fix `main`.

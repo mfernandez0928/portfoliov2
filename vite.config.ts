@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { content } from './src/content/index.ts'
 import { findTodos } from './src/content/todo.ts'
 import { renderHead, resolveSiteUrl } from './src/seo/head.ts'
+import { PREVIEW_CSP } from './src/seo/headers.ts'
 
 // Production build fails while content still has TODOs. Use `npm run build:draft` to preview with them.
 function contentCheck(): Plugin {
@@ -43,6 +44,8 @@ export default defineConfig(({ isSsrBuild }) => ({
   plugins: [contentCheck(), seoHead(), react(), tailwindcss()],
   // SSR bundle only renders HTML; it needs no copy of public/.
   build: { sourcemap: false, copyPublicDir: !isSsrBuild },
+  // Same policy as the live site, so `npm run preview` and the e2e tests catch CSP problems.
+  preview: { headers: { 'Content-Security-Policy': PREVIEW_CSP } },
   test: {
     environment: 'jsdom',
     setupFiles: ['./vitest.setup.ts'],
