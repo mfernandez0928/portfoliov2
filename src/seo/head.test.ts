@@ -13,6 +13,11 @@ test('open graph image is absolute', () => {
   expect(head).toContain('property="og:image" content="https://markdev.frlops.com/og.png"')
 })
 
+test('logo icons for browser tabs and phone home screens', () => {
+  expect(head).toContain('href="/favicon.ico"')
+  expect(head).toContain('rel="apple-touch-icon" href="/apple-touch-icon.png"')
+})
+
 test('JSON-LD Person links to FerruleOps and cannot break out of its script tag', () => {
   expect(head).toContain('"@type":"Person"')
   expect(head).toContain('https://frlops.com/')

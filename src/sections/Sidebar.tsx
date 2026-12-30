@@ -62,6 +62,10 @@ export function Sidebar({ open, inert, onClose, onOpenTab }: Props) {
 
   return (
     <aside className="sb" id="sb" aria-label="Site navigation" data-open={open || undefined} inert={inert || undefined}>
+      <div className="logo" role="img" aria-label="MarkDev">
+        <img className="lm" src="/logo/mark.webp" alt="" width={143} height={96} />
+        <img className="lw" src="/logo/wordmark.webp" alt="" width={522} height={72} />
+      </div>
       <div className="prof">
         <img src={profile.avatar} alt={profile.name} width={46} height={46} />
         <div>

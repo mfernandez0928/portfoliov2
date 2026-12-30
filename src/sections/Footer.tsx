@@ -5,7 +5,10 @@ export function Footer() {
   const { contact } = content;
   return (
     <footer>
-      <span>{contact.copyright}</span>
+      <span className="fb">
+        <img src="/logo/badge.webp" alt="MarkDev logo" width={320} height={320} loading="lazy" />
+        {contact.copyright}
+      </span>
       <span>
         {contact.footerLine}{" "}
         <a href={FERRULEOPS_URL} target="_blank" rel="noopener">
