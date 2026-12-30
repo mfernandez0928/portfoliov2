@@ -14,7 +14,7 @@ test('open graph image is absolute', () => {
 })
 
 test('logo icons for browser tabs and phone home screens', () => {
-  expect(head).toContain('href="/favicon.ico"')
+  expect(head).toContain('href="/logo/icon-96.png"')
   expect(head).toContain('rel="apple-touch-icon" href="/apple-touch-icon.png"')
 })
 

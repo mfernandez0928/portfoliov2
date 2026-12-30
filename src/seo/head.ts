@@ -51,7 +51,7 @@ export function renderHead(baseUrl: string = SITE_URL): string {
     `<link rel="canonical" href="${url}" />`,
     meta('name', 'theme-color', brand.bg),
     meta('name', 'color-scheme', 'dark'),
-    '<link rel="icon" href="/favicon.ico" sizes="any" />',
+    '<link rel="icon" type="image/png" sizes="96x96" href="/logo/icon-96.png" />',
     '<link rel="apple-touch-icon" href="/apple-touch-icon.png" />',
     meta('property', 'og:type', 'website'),
     meta('property', 'og:title', TITLE),
